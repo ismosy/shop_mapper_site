@@ -15,4 +15,4 @@ ShopMapper is a shopping list application that allows users to create and manage
 For app support, contact: [easyinfoview@gmail.com](mailto:easyinfoview@gmail.com)
 
 ---
-© 2025 ShopMapper. All rights reserved.
+© 2026 ShopMapper. All rights reserved.
